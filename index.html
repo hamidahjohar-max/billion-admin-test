@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ujian log masuk - Billion Admin</title>
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js" integrity="sha384-8iyj9fdzaHyaEbnrpV+/XO7DfQDpyCLUCXjvf8ZUSCdo2V6Tl2aFEkgp+PKsaN+p" crossorigin="anonymous"></script>
+  <script defer src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"></script>
+  <script defer src="test.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Ujian CAPTCHA admin</h1>
+    <p>Halaman ini hanya menggunakan projek Supabase ujian, bukan aplikasi utama.</p>
+    <p>Gunakan akaun ujian sahaja. Halaman ini tidak membuka konsol admin.</p>
+    <form id="form">
+      <p><label for="email">E-mel akaun ujian</label><br><input id="email" type="email" autocomplete="username" required></p>
+      <p><label for="password">Kata laluan akaun ujian</label><br><input id="password" type="password" autocomplete="current-password" required></p>
+      <div id="captcha"></div>
+      <p><button type="submit">Uji log masuk</button></p>
+    </form>
+    <p id="status" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>
